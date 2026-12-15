@@ -30,19 +30,46 @@
 </header>
 
 <main id="contenu">
-<div class="page" id="accueil">
-  <div class="hero">
+<div class="accueil" id="accueil">
+  <canvas aria-hidden="true"></canvas>
+  <div class="page hero">
     <div>
       <h1>Harold Naoussy</h1>
       <p class="role">Technicien support ERP en alternance chez 1Life et étudiant en BTS SIO option SISR.</p>
-      <p class="devise">Je cherche la cause d'une panne, pas seulement son symptôme. Exemple avec un incident que j'ai résolu en décembre.</p>
+      <p class="devise">Je dépanne des entreprises industrielles sur leur logiciel de gestion, et je me forme à l'administration des systèmes et des réseaux.</p>
       <div class="actions">
         <a class="btn plein" href="1life.html">Mon alternance chez 1Life</a>
         <a class="btn" href="epreuve-e5.html">Épreuve E5</a>
         <a class="btn" href="cv.pdf">Télécharger mon CV</a>
       </div>
     </div>
-    <figure class="incident" data-etape="4">
+    <div>
+      <div class="scene"></div>
+      <div class="etapes formes" role="group" aria-label="Forme de l'animation">
+        <button type="button" value="serveur" aria-pressed="true">Serveur</button>
+        <button type="button" value="base" aria-pressed="false">Base SQL</button>
+        <button type="button" value="reseau" aria-pressed="false">Réseau</button>
+        <button type="button" value="initiales" aria-pressed="false">HN</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+  <ul class="reperes">
+    <li><span class="grand">1Life</span>Alternance d'octobre 2026 à octobre 2028</li>
+    <li><span class="grand">BTS SIO SISR</span>Institut F2I, Vincennes, session 2028</li>
+    <li><span class="grand">14 réalisations</span>pour l'épreuve E5, dont 10 chez 1Life</li>
+    <li><span class="grand">2019 – 2026</span>Support informatique en PME avant l'alternance</li>
+  </ul>
+</div>
+
+<section class="page bloc cas">
+  <div>
+    <h2>Chercher la cause, pas seulement le symptôme</h2>
+    <p>Le 11 décembre 2026, la mise à jour d'un ERP s'arrête chez un client, avec une erreur qui n'explique rien. Voici comment je suis remonté jusqu'à la cause.</p>
+  </div>
+  <figure class="incident" data-etape="4">
         <svg viewBox="0 0 480 410" role="img" aria-label="Schéma d'un incident réel : une mise à jour échoue sur le serveur, mais la cause est un poste resté connecté.">
           <path class="fil lien" d="M240 68V140"/>
           <path class="fil" d="M330 182H364M240 224V276M80 276H400M80 276V326M240 276V326M400 276V326"/>
@@ -84,14 +111,7 @@
           <span class="etat e4">Utilisateurs déconnectés, serveur redémarré, mise à jour relancée&nbsp;: tout est installé. <a href="epreuve-e5.html#r10">Lire la fiche de cet incident</a></span>
         </figcaption>
       </figure>
-  </div>
-  <ul class="reperes">
-    <li><span class="grand">1Life</span>Alternance d'octobre 2026 à octobre 2028</li>
-    <li><span class="grand">BTS SIO SISR</span>Institut F2I, Vincennes, session 2028</li>
-    <li><span class="grand">14 réalisations</span>pour l'épreuve E5, dont 10 chez 1Life</li>
-    <li><span class="grand">2019 – 2026</span>Support informatique en PME avant l'alternance</li>
-  </ul>
-</div>
+</section>
 
 <section class="page bloc duo" id="a-propos">
   <div>
@@ -447,5 +467,6 @@
   </div>
 </footer>
 <script src="script.js"></script>
+<script src="particules.js"></script>
 </body>
 </html>

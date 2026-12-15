@@ -8,7 +8,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; min-width: 0; }
 body { font: 17px/1.6 Barlow, Arial, sans-serif; color: light-dark(#0f2a2e, #eef6f4); background: light-dark(#eff4f2, #0b2024); overflow-x: clip; }
 h1, h2, h3, .grand { font-family: "Barlow Condensed", Barlow, sans-serif; font-weight: 600; line-height: 1.08; text-wrap: balance; }
-h1 { font-size: clamp(52px, 8vw, 92px); }
+h1 { font-size: clamp(56px, 8.4vw, 108px); }
 h2 { font-size: clamp(34px, 4.4vw, 48px); margin-bottom: 14px; }
 h3 { font-size: 24px; }
 a { color: light-dark(#0a6b5e, #4fd6bb); text-underline-offset: 3px; }
@@ -43,10 +43,16 @@ code, pre { font-family: Consolas, Menlo, monospace; font-size: 15px; }
 .btn.plein { background: light-dark(#0a6b5e, #4fd6bb); border-color: light-dark(#0a6b5e, #4fd6bb); color: light-dark(#ffffff, #08201f); }
 .btn.plein:hover { background: light-dark(#08574c, #7de4cf); }
 
-/* Accueil : présentation et schéma d'incident */
-.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding-block: 64px 56px; }
-.role { font-size: 22px; line-height: 1.4; margin-top: 18px; max-width: 30ch; }
-.devise { margin-top: 14px; max-width: 46ch; color: light-dark(#48605f, #a9c1c0); }
+/* Accueil : présentation et animation de particules */
+.accueil { position: relative; overflow: hidden; background: radial-gradient(light-dark(#b9cfc9, #1b4248) 1px, transparent 1.5px) 0 0 / 28px 28px, radial-gradient(52% 78% at 76% 46%, light-dark(#c4e3da, #14514f), transparent), radial-gradient(40% 70% at 4% 10%, light-dark(#dbe9f0, #123a4a), transparent); }
+.accueil canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.hero { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; min-height: min(760px, 100svh - 68px); padding-block: 40px; }
+.role { font-size: 24px; line-height: 1.4; margin-top: 20px; max-width: 30ch; }
+.devise { margin-top: 16px; max-width: 44ch; color: light-dark(#3f5857, #b4cbc9); }
+.scene { height: clamp(320px, 54vh, 520px); }
+.formes { max-width: 440px; margin-inline: auto; }
+.cas { display: grid; grid-template-columns: 5fr 7fr; gap: 56px; align-items: center; }
+.cas .incident { width: 100%; max-width: 600px; justify-self: end; }
 .incident { background: light-dark(#ffffff, #123035); border-radius: 14px; padding: 24px; }
 .incident svg { display: block; width: 100%; height: auto; }
 .fil { fill: none; stroke: light-dark(#8fa9a5, #4a7379); stroke-width: 2.5; }
@@ -64,7 +70,7 @@ svg .petit { font-weight: 400; font-size: 18px; fill: light-dark(#48605f, #a9c1c
 .etapes button { min-height: 44px; border: 0; border-top: 4px solid light-dark(#c6d5d1, #24474d); background: none; font-size: 16px; padding-top: 4px; }
 .etapes button[aria-pressed="true"] { border-color: light-dark(#0a6b5e, #4fd6bb); font-weight: 600; }
 .legende { margin-top: 12px; min-height: 5em; font-size: 16px; }
-.reperes { padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); border-block: 1px solid light-dark(#c6d5d1, #24474d); }
+.reperes { padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid light-dark(#c6d5d1, #24474d); }
 .reperes li { list-style: none; margin: 0; padding: 22px 24px; font-size: 16px; line-height: 1.4; color: light-dark(#48605f, #a9c1c0); border-left: 1px solid light-dark(#c6d5d1, #24474d); }
 .reperes li:first-child { border: 0; padding-left: 0; }
 .grand { display: block; font-size: 34px; margin-bottom: 6px; color: light-dark(#0f2a2e, #eef6f4); }
@@ -191,14 +197,16 @@ footer p + p { margin-top: 10px; }
   #menu { position: fixed; inset: 68px 0 auto 0; width: 100%; padding: 12px 24px 24px; background: light-dark(#eff4f2, #0b2024); border-bottom: 1px solid light-dark(#c6d5d1, #24474d); }
   #menu:not(:popover-open) { display: none; }
   #menu:popover-open { display: grid; grid-template-columns: 1fr 1fr; }
-  .hero, .duo, .bande .page, .projet { grid-template-columns: 1fr; gap: 36px; }
+  .hero, .cas, .duo, .bande .page, .projet { grid-template-columns: 1fr; gap: 36px; }
+  .cas .incident { justify-self: start; }
   .methode { grid-template-columns: 1fr 1fr; }
   .cartes, .trois { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 720px) {
   .page { width: calc(100% - 32px); }
   .bloc { padding-top: 76px; }
-  .hero { padding-block: 40px; }
+  .hero { padding-block: 40px 24px; gap: 8px; }
+  .scene { height: 330px; }
   .incident { padding: 16px; }
   .reperes { grid-template-columns: 1fr 1fr; }
   .reperes li { padding: 18px 12px 18px 0; border: 0; }

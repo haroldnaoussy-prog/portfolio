@@ -29,7 +29,7 @@ const ouvrirFiche = () => {
 addEventListener('hashchange', ouvrirFiche);
 ouvrirFiche();
 
-// Accueil : le schéma d'incident se joue une fois, puis le visiteur choisit l'étape
+// Accueil : le schéma d'incident se joue une fois quand il arrive à l'écran, puis le visiteur choisit l'étape
 const incident = document.querySelector('.incident');
 if (incident) {
   const boutons = [...incident.querySelectorAll('.etapes button')];
@@ -42,6 +42,10 @@ if (incident) {
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     let n = 1;
     afficher(n);
-    minuteur = setInterval(() => { afficher(++n); if (n === 4) clearInterval(minuteur); }, 3500);
+    new IntersectionObserver(([e], veilleur) => {
+      if (!e.isIntersecting) return;
+      veilleur.disconnect();
+      minuteur = setInterval(() => { afficher(++n); if (n === 4) clearInterval(minuteur); }, 3500);
+    }, { threshold: .6 }).observe(incident);
   }
 }
