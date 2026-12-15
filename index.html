@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harold Naoussy, portfolio BTS SIO SISR</title>
+<meta name="description" content="Portfolio de Harold Naoussy, technicien support ERP en alternance chez 1Life et étudiant en BTS SIO option SISR.">
+<link rel="icon" href="icone.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<header class="barre">
+  <div class="page">
+    <a class="logo" href="#accueil">Harold Naoussy</a>
+    <nav id="menu" popover aria-label="Menu principal">
+      <a href="#a-propos">À propos</a>
+      <a href="1life.html">1Life</a>
+      <a href="#parcours">Parcours</a>
+      <a href="projets.html">Projets</a>
+      <a href="#veille">Veille</a>
+      <a href="bts-sio.html">BTS SIO</a>
+      <a href="epreuve-e5.html">Épreuve E5</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="rond" id="theme" type="button" aria-label="Changer de thème">Thème</button>
+    <button class="rond burger" type="button" popovertarget="menu">Menu</button>
+  </div>
+</header>
+
+<main id="contenu">
+<div class="page" id="accueil">
+  <div class="hero">
+    <div>
+      <h1>Harold Naoussy</h1>
+      <p class="role">Technicien support ERP en alternance chez 1Life et étudiant en BTS SIO option SISR.</p>
+      <p class="devise">Je cherche la cause d'une panne, pas seulement son symptôme. Exemple avec un incident que j'ai résolu en décembre.</p>
+      <div class="actions">
+        <a class="btn plein" href="1life.html">Mon alternance chez 1Life</a>
+        <a class="btn" href="epreuve-e5.html">Épreuve E5</a>
+        <a class="btn" href="cv.pdf">Télécharger mon CV</a>
+      </div>
+    </div>
+    <figure class="incident" data-etape="4">
+        <svg viewBox="0 0 480 410" role="img" aria-label="Schéma d'un incident réel : une mise à jour échoue sur le serveur, mais la cause est un poste resté connecté.">
+          <path class="fil lien" d="M240 68V140"/>
+          <path class="fil" d="M330 182H364M240 224V276M80 276H400M80 276V326M240 276V326M400 276V326"/>
+          <circle class="noeud" cx="240" cy="276" r="6"/>
+          <rect class="boite" x="130" y="10" width="220" height="58" rx="8"/>
+          <text x="240" y="45">Support 1Life</text>
+          <rect class="boite serveur" x="150" y="140" width="180" height="84" rx="8"/>
+          <text x="240" y="176">Serveur ERP</text>
+          <text class="petit etat e1" x="240" y="203">Erreur 1603</text>
+          <text class="petit etat e2" x="240" y="203">Journal ouvert</text>
+          <text class="petit etat e3" x="240" y="203">Fichiers bloqués</text>
+          <text class="petit etat e4" x="240" y="203">Version 16.20</text>
+          <path class="boite" d="M364 154v56c0 7 24 12 54 12s54-5 54-12v-56"/>
+          <ellipse class="boite" cx="418" cy="154" rx="54" ry="12"/>
+          <text class="petit" x="418" y="198">SQL Server</text>
+          <rect class="boite" x="14" y="326" width="132" height="74" rx="8"/>
+          <text x="80" y="358">Poste 1</text>
+          <text class="petit" x="80" y="384">Déconnecté</text>
+          <rect class="boite" x="174" y="326" width="132" height="74" rx="8"/>
+          <text x="240" y="358">Poste 2</text>
+          <text class="petit" x="240" y="384">Déconnecté</text>
+          <rect class="boite fautif" x="334" y="326" width="132" height="74" rx="8"/>
+          <text x="400" y="358">Poste 3</text>
+          <text class="petit etat e1" x="400" y="384">?</text>
+          <text class="petit etat e2" x="400" y="384">?</text>
+          <text class="petit etat e3" x="400" y="384">Connecté</text>
+          <text class="petit etat e4" x="400" y="384">Déconnecté</text>
+        </svg>
+        <div class="etapes">
+          <button type="button" value="1" aria-pressed="false">Symptôme</button>
+          <button type="button" value="2" aria-pressed="false">Diagnostic</button>
+          <button type="button" value="3" aria-pressed="false">Cause</button>
+          <button type="button" value="4" aria-pressed="true">Solution</button>
+        </div>
+        <figcaption class="legende">
+          <span class="etat e1">La mise à jour de l'ERP échoue sur le serveur du client avec l'erreur 1603, un message qui ne dit pas pourquoi.</span>
+          <span class="etat e2">Je prends la main à distance et je lis le journal d'installation au lieu de relancer à l'aveugle.</span>
+          <span class="etat e3">Un utilisateur est resté connecté à l'ERP&nbsp;: les fichiers à remplacer sont bloqués.</span>
+          <span class="etat e4">Utilisateurs déconnectés, serveur redémarré, mise à jour relancée&nbsp;: tout est installé. <a href="epreuve-e5.html#r10">Lire la fiche de cet incident</a></span>
+        </figcaption>
+      </figure>
+  </div>
+  <ul class="reperes">
+    <li><span class="grand">1Life</span>Alternance d'octobre 2026 à octobre 2028</li>
+    <li><span class="grand">BTS SIO SISR</span>Institut F2I, Vincennes, session 2028</li>
+    <li><span class="grand">14 réalisations</span>pour l'épreuve E5, dont 10 chez 1Life</li>
+    <li><span class="grand">2019 – 2026</span>Support informatique en PME avant l'alternance</li>
+  </ul>
+</div>
+
+<section class="page bloc duo" id="a-propos">
+  <div>
+    <h2>À propos de moi</h2>
+    <p>J'ai commencé par l'électrotechnique, puis j'ai géré pendant près de sept ans l'informatique d'une PME&nbsp;: postes, imprimantes, réseau, site web. C'est là que j'ai voulu en faire mon métier.</p>
+    <p>Depuis octobre 2026, je suis technicien support ERP chez 1Life. J'aide des entreprises industrielles quand leur logiciel de gestion se bloque, et je prépare en parallèle un BTS SIO option SISR.</p>
+    <p>Mon objectif&nbsp;: devenir administrateur systèmes et réseaux.</p>
+    <p class="doux">Île-de-France, permis B, anglais intermédiaire. En dehors de l'informatique&nbsp;: football, natation et musculation.</p>
+  </div>
+  <div>
+    <h3>Mes compétences</h3>
+    <p class="doux">Ouvrez une carte pour voir où je m'en sers.</p>
+    <div class="competences">
+      <button type="button" popovertarget="c-support"><b>Support et tickets</b><span>Téléphone, TeamViewer, GLPI</span></button>
+      <button type="button" popovertarget="c-erp"><b>ERP Cegid PMI</b><span>Ventes, production, comptabilité</span></button>
+      <button type="button" popovertarget="c-windows"><b>Windows Server</b><span>Services, sessions, installations</span></button>
+      <button type="button" popovertarget="c-sql"><b>Bases de données</b><span>SQL Server, MySQL, phpMyAdmin</span></button>
+      <button type="button" popovertarget="c-reseau"><b>Réseau et Cisco</b><span>TCP/IP, adressage, Packet Tracer</span></button>
+      <button type="button" popovertarget="c-virtualisation"><b>Virtualisation</b><span>Hyper-V, VMware, VirtualBox, Proxmox</span></button>
+      <button type="button" popovertarget="c-materiel"><b>Matériel et câblage</b><span>Montage, composants, RJ45</span></button>
+      <button type="button" popovertarget="c-procedures"><b>Procédures</b><span>Word, PDF, captures commentées</span></button>
+      <button type="button" popovertarget="c-web"><b>Web</b><span>HTML, CSS, PHP, JavaScript</span></button>
+    </div>
+  </div>
+  <div class="fenetre" id="c-support" popover>
+    <h3>Support et tickets</h3>
+    <p>Chez 1Life, je prends en charge les tickets des clients&nbsp;: j'analyse la demande, je prends la main à distance, je corrige et je rédige la solution.</p><p>Avant cela, j'ai assuré pendant près de sept ans le support d'une PME&nbsp;: mots de passe, connexion, imprimantes, logiciels.</p>
+    <a class="btn" href="1life.html">Voir mes réalisations chez 1Life</a>
+    <button class="btn" type="button" popovertarget="c-support" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="c-erp" popover>
+    <h3>ERP Cegid PMI</h3>
+    <p>Cegid Manufacturing PMI est le logiciel de gestion que je supporte au quotidien. Il couvre les ventes, les achats, la production, l'atelier et la comptabilité d'une entreprise industrielle.</p><ul><li>Paramétrage et diagnostic d'anomalies</li><li>Installation, mises à jour et licences</li></ul>
+    <a class="btn" href="epreuve-e5.html#r3">Exemple&nbsp;: une facturation à corriger</a>
+    <button class="btn" type="button" popovertarget="c-erp" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="c-windows" popover>
+    <h3>Windows Server</h3>
+    <p>J'interviens sur les serveurs des clients&nbsp;: contrôle des services, gestion des sessions Bureau à distance, espace disque, lecture des journaux d'installation, redémarrages.</p><p>Active Directory, DHCP et DNS font partie de ma formation SISR.</p>
+    <a class="btn" href="epreuve-e5.html#r10">Exemple&nbsp;: une mise à jour en échec</a>
+    <button class="btn" type="button" popovertarget="c-windows" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="c-sql" popover>
+    <h3>Bases de données</h3>
+    <p>En entreprise, je travaille sur SQL Server&nbsp;: sauvegardes avant intervention, contrôle des bases et des enregistrements.</p><p>En cours, j'utilise MySQL et phpMyAdmin&nbsp;: sélections, regroupements, sous-requêtes, création de tables.</p>
+    <a class="btn" href="projets.html#cinema">Voir mes requêtes SQL</a>
+    <button class="btn" type="button" popovertarget="c-sql" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="c-reseau" popover>
+    <h3>Réseau et Cisco</h3>
+    <p>Plan d'adressage, masques, passerelles, commutateurs et routeurs&nbsp;: je monte et je teste mes réseaux dans Cisco Packet Tracer.</p><p>J'ai aussi mis en réseau le parc d'une PME, câblage RJ45 compris.</p>
+    <a class="btn" href="projets.html#reseau">Voir le TP réseau</a>
+    <button class="btn" type="button" popovertarget="c-reseau" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="c-virtualisation" popover>
+    <h3>Virtualisation</h3>
+    <p>VMware, VirtualBox et Proxmox me servent à monter des machines de test pour la formation.</p><p>Chez 1Life, les machines virtuelles du support tournent sous Hyper-V. Je prépare l'automatisation de leur entretien.</p>
+    <a class="btn" href="projets.html#vm">Voir le projet en cours</a>
+    <button class="btn" type="button" popovertarget="c-virtualisation" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="c-materiel" popover>
+    <h3>Matériel et câblage</h3>
+    <p>Montage de PC, remplacement de composants (mémoire, disque, alimentation), installation de postes et d'imprimantes, câblage réseau.</p><p>Mon BTS Électrotechnique m'a aussi appris à lire un schéma électrique et à chercher une panne avec méthode.</p>
+    <button class="btn" type="button" popovertarget="c-materiel" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="c-procedures" popover>
+    <h3>Procédures</h3>
+    <p>Quand une manipulation peut resservir, je la documente&nbsp;: prérequis, étapes illustrées, points de vigilance.</p><p>J'ai rédigé trois procédures internes pour l'équipe support de 1Life en novembre et décembre 2026.</p>
+    <a class="btn" href="epreuve-e5.html#r11">Exemple&nbsp;: déclarer une base</a>
+    <button class="btn" type="button" popovertarget="c-procedures" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="c-web" popover>
+    <h3>Web</h3>
+    <p>Des bases utiles à un administrateur&nbsp;: comprendre un site, sa base de données et son hébergement.</p><ul><li>Pages dynamiques en PHP reliées à MySQL</li><li>Sites en HTML et CSS hébergés sur GitHub Pages</li></ul>
+    <a class="btn" href="projets.html">Voir mes projets</a>
+    <button class="btn" type="button" popovertarget="c-web" popovertargetaction="hide">Fermer</button>
+  </div>
+</section>
+
+<section class="bande" id="alternance">
+  <div class="page">
+    <div>
+      <h2>Mon alternance chez 1Life</h2>
+      <p>1Life, filiale du groupe Visiativ, accompagne des entreprises industrielles sur l'ERP Cegid Manufacturing PMI. J'y suis technicien support depuis octobre 2026, à Massy.</p>
+      <div class="actions"><a class="btn" href="1life.html">Voir mes missions et mes réalisations</a></div>
+    </div>
+    <ul class="missions">
+      <li><b>Support des utilisateurs</b>Tickets, téléphone et prise en main à distance sur l'ERP Cegid Manufacturing PMI.</li>
+      <li><b>Mises à jour et déploiement</b>Sauvegarde SQL Server, installation sur le serveur, mise à jour des postes, contrôle final.</li>
+      <li><b>Diagnostic d'incidents</b>Facturation, comptabilité, licences, installations&nbsp;: je remonte du message d'erreur à sa cause.</li>
+      <li><b>Procédures et veille</b>Trois procédures internes rédigées, et un suivi de la réforme de la facturation électronique.</li>
+      <li><b>Projet d'infrastructure</b>Automatisation de l'entretien des machines virtuelles internes. En cours.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="page bloc" id="parcours">
+  <h2>Mon parcours</h2>
+  <p class="intro">Formation et expérience, de l'électrotechnique à l'infrastructure informatique.</p>
+  <div class="filtres" data-cible=".parcours > div" role="group" aria-label="Filtrer">
+    <button type="button" value="" aria-pressed="true">Tout voir</button>
+    <button type="button" value="formation" aria-pressed="false">Formation</button>
+    <button type="button" value="experience" aria-pressed="false">Expérience</button>
+  </div>
+  <div class="parcours">
+    <div data-tags="experience">
+      <h3>Expérience</h3>
+      <ol class="ligne">
+        <li class="actuel">
+          <time>Oct. 2026 – oct. 2028</time>
+          <h4>Technicien support ERP, en alternance</h4>
+          <p class="doux">1Life (groupe Visiativ), Massy</p>
+          <button class="plus" type="button" popovertarget="exp-1life">En savoir plus</button>
+        </li>
+        <li>
+          <time>2019 – 2026</time>
+          <h4>Support informatique et assistant de direction</h4>
+          <p class="doux">Le Jardin des Colombes</p>
+          <button class="plus" type="button" popovertarget="exp-jdc">En savoir plus</button>
+        </li>
+        <li>
+          <time>2018 et 2019</time>
+          <h4>Stages en électrotechnique</h4>
+          <p class="doux">Arianne Climatisation</p>
+          <button class="plus" type="button" popovertarget="exp-arianne">En savoir plus</button>
+        </li>
+        <li>
+          <time>Juin 2017</time>
+          <h4>Stage en automatismes</h4>
+          <p class="doux">ERC Automatismes</p>
+          <button class="plus" type="button" popovertarget="exp-erc">En savoir plus</button>
+        </li>
+      </ol>
+    </div>
+    <div data-tags="formation">
+      <h3>Formation</h3>
+      <ol class="ligne">
+        <li class="actuel">
+          <time>2026 – 2028</time>
+          <h4>BTS SIO, option SISR</h4>
+          <p class="doux">Institut F2I, Vincennes</p>
+          <button class="plus" type="button" popovertarget="bts-sio">En savoir plus</button>
+        </li>
+        <li>
+          <time>2016 – 2019</time>
+          <h4>BTS Électrotechnique</h4>
+          <p class="doux">Lycée Diderot, Paris</p>
+          <button class="plus" type="button" popovertarget="bts-elec">En savoir plus</button>
+        </li>
+        <li>
+          <time>2016</time>
+          <h4>Baccalauréat scientifique</h4>
+          <p class="doux">Lycée Mozart</p>
+          <button class="plus" type="button" popovertarget="bac">En savoir plus</button>
+        </li>
+      </ol>
+    </div>
+  </div>
+  <div class="fenetre" id="exp-1life" popover>
+    <h3>Technicien support ERP, en alternance</h3>
+    <p class="doux">1Life (groupe Visiativ), Massy, oct. 2026 – oct. 2028</p><p>Support des entreprises industrielles qui utilisent l'ERP Cegid Manufacturing PMI.</p><ul><li>Tickets, téléphone et prise en main à distance</li><li>Mises à jour de version, sauvegardes SQL Server, postes clients</li><li>Résolution d'incidents&nbsp;: facturation, comptabilité, licences, installation</li><li>Procédures internes, veille et entretien des machines virtuelles</li></ul>
+    <a class="btn" href="1life.html">Voir mon alternance en détail</a>
+    <button class="btn" type="button" popovertarget="exp-1life" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="exp-jdc" popover>
+    <h3>Support informatique et assistant de direction</h3>
+    <p class="doux">Le Jardin des Colombes, 2019 – 2026</p><p>J'ai géré l'informatique d'une PME de l'événementiel, en plus de son administration.</p><ul><li>Diagnostic matériel et logiciel, incidents de premier niveau</li><li>Installation des postes, imprimantes et périphériques</li><li>Mise en réseau du parc, mises à jour et correctifs de sécurité</li><li>Site vitrine, suivi administratif et planification</li></ul>
+    <button class="btn" type="button" popovertarget="exp-jdc" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="exp-arianne" popover>
+    <h3>Stages en électrotechnique</h3>
+    <p class="doux">Arianne Climatisation, 2018 et 2019</p><p>Deux stages, en janvier et février 2018 puis 2019.</p><ul><li>Dépannage de climatisations et d'armoires électriques</li><li>Installation et mise en service de VMC</li><li>Lecture de schémas techniques</li></ul>
+    <button class="btn" type="button" popovertarget="exp-arianne" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="exp-erc" popover>
+    <h3>Stage en automatismes</h3>
+    <p class="doux">ERC Automatismes, juin 2017</p><p>Câblage de moteurs et d'armoires de contrôle, logique de contrôle-commande.</p>
+    <button class="btn" type="button" popovertarget="exp-erc" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="bts-sio" popover>
+    <h3>BTS SIO, option SISR</h3>
+    <p class="doux">Institut F2I, Vincennes, 2026 – 2028</p><p>Solutions d'infrastructure, systèmes et réseaux. Je suis la formation en alternance, au rythme d'une semaine à l'école et une semaine en entreprise.</p><ul><li>Réseaux et Cisco Packet Tracer</li><li>Virtualisation&nbsp;: VMware, VirtualBox, Proxmox</li><li>Bases de données SQL et pages web en PHP</li></ul>
+    <a class="btn" href="bts-sio.html">Découvrir la formation</a>
+    <button class="btn" type="button" popovertarget="bts-sio" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="bts-elec" popover>
+    <h3>BTS Électrotechnique</h3>
+    <p class="doux">Lycée Diderot, Paris, 2016 – 2019</p><p>Obtenu avec 15/20 et les félicitations du jury.</p><p>Projet de fin d'études&nbsp;: conception et programmation d'une armoire de contrôle avec interface homme-machine, variateurs et automates.</p>
+    <button class="btn" type="button" popovertarget="bts-elec" popovertargetaction="hide">Fermer</button>
+  </div>
+  <div class="fenetre" id="bac" popover>
+    <h3>Baccalauréat scientifique</h3>
+    <p class="doux">Lycée Mozart, 2016</p><p>Mention Assez Bien.</p>
+    <button class="btn" type="button" popovertarget="bac" popovertargetaction="hide">Fermer</button>
+  </div>
+</section>
+
+<section class="page bloc" id="projets">
+  <h2>Mes projets</h2>
+  <p class="intro">Réseau, systèmes, bases de données et web, en entreprise et en formation.</p>
+  <div class="filtres" data-cible="#projets .cartes a" role="group" aria-label="Filtrer">
+    <button type="button" value="" aria-pressed="true">Tous</button>
+    <button type="button" value="reseau" aria-pressed="false">Réseau</button>
+    <button type="button" value="systemes" aria-pressed="false">Systèmes</button>
+    <button type="button" value="bdd" aria-pressed="false">Base de données</button>
+    <button type="button" value="web" aria-pressed="false">Web</button>
+  </div>
+  <div class="cartes">
+    <a href="projets.html#reseau" data-tags="reseau">
+      <svg viewBox="0 0 360 150" aria-hidden="true"><path class="fil" d="M180 44V72M90 72H270M90 72V100M270 72V100M54 100H126M234 100H306"/><rect class="vif" x="150" y="20" width="60" height="26" rx="5"/><circle class="gris" cx="90" cy="72" r="5"/><circle class="gris" cx="270" cy="72" r="5"/><rect class="fond" x="39" y="100" width="30" height="24" rx="3"/><rect class="fond" x="75" y="100" width="30" height="24" rx="3"/><rect class="fond" x="111" y="100" width="30" height="24" rx="3"/><rect class="fond" x="219" y="100" width="30" height="24" rx="3"/><rect class="fond" x="255" y="100" width="30" height="24" rx="3"/><rect class="fond" x="291" y="100" width="30" height="24" rx="3"/></svg>
+      <div>
+        <h3>Deux réseaux reliés par un routeur</h3>
+        <p class="doux">Adressage, commutateurs, passerelles et routage dans Cisco Packet Tracer.</p>
+        <ul class="tags"><li>Réseau</li><li>Cisco</li></ul>
+      </div>
+    </a>
+    <a href="projets.html#vm" data-tags="systemes">
+      <svg viewBox="0 0 360 150" aria-hidden="true"><rect class="fond" x="60" y="32" width="240" height="18" rx="4"/><rect class="alerte" x="60" y="32" width="222" height="18" rx="4"/><rect class="fond" x="60" y="62" width="240" height="18" rx="4"/><rect class="vif" x="60" y="62" width="128" height="18" rx="4"/><rect class="fond" x="60" y="92" width="240" height="18" rx="4"/><rect class="vif" x="60" y="92" width="112" height="18" rx="4"/></svg>
+      <div>
+        <h3>Maintenance des machines virtuelles</h3>
+        <p class="doux">Script PowerShell pour entretenir des VM Hyper-V. Projet 1Life, en cours.</p>
+        <ul class="tags"><li>Systèmes</li><li>PowerShell</li></ul>
+      </div>
+    </a>
+    <a href="projets.html#cinema" data-tags="bdd web">
+      <svg viewBox="0 0 360 150" aria-hidden="true"><rect class="vif" x="70" y="24" width="220" height="22" rx="4"/><rect class="fond" x="70" y="52" width="100" height="18" rx="3"/><rect class="fond" x="176" y="52" width="54" height="18" rx="3"/><rect class="fond" x="236" y="52" width="54" height="18" rx="3"/><rect class="fond" x="70" y="76" width="100" height="18" rx="3"/><rect class="fond" x="176" y="76" width="54" height="18" rx="3"/><rect class="fond" x="236" y="76" width="54" height="18" rx="3"/><rect class="fond" x="70" y="100" width="100" height="18" rx="3"/><rect class="fond" x="176" y="100" width="54" height="18" rx="3"/><rect class="fond" x="236" y="100" width="54" height="18" rx="3"/></svg>
+      <div>
+        <h3>Base de données cinéma</h3>
+        <p class="doux">Requêtes SQL et page PHP qui affiche les films de la base.</p>
+        <ul class="tags"><li>Base de données</li><li>PHP</li></ul>
+      </div>
+    </a>
+    <a href="projets.html#chat" data-tags="bdd web">
+      <svg viewBox="0 0 360 150" aria-hidden="true"><rect class="fond" x="64" y="26" width="150" height="30" rx="9"/><rect class="vif" x="146" y="64" width="150" height="30" rx="9"/><rect class="fond" x="64" y="102" width="96" height="22" rx="9"/></svg>
+      <div>
+        <h3>Mini-chat</h3>
+        <p class="doux">Formulaire, base MySQL et affichage des messages. En cours.</p>
+        <ul class="tags"><li>Base de données</li><li>PHP</li></ul>
+      </div>
+    </a>
+    <a href="projets.html#portfolio" data-tags="web">
+      <svg viewBox="0 0 360 150" aria-hidden="true"><rect class="fond" x="80" y="20" width="200" height="110" rx="7"/><rect class="gris" x="80" y="20" width="200" height="16" rx="7"/><rect class="vif" x="96" y="52" width="76" height="14" rx="3"/><rect class="gris" x="96" y="76" width="60" height="7" rx="3"/><rect class="gris" x="96" y="90" width="66" height="7" rx="3"/><path class="fil" d="M224 66V88M204 102V88H246V102"/><rect class="vif" x="208" y="48" width="32" height="18" rx="3"/><rect class="gris" x="192" y="102" width="24" height="14" rx="3"/><rect class="gris" x="234" y="102" width="24" height="14" rx="3"/></svg>
+      <div>
+        <h3>Ce portfolio</h3>
+        <p class="doux">Cinq pages en HTML, CSS et JavaScript, sans framework.</p>
+        <ul class="tags"><li>Web</li></ul>
+      </div>
+    </a>
+    <a href="projets.html#jardin" data-tags="web">
+      <svg viewBox="0 0 360 150" aria-hidden="true"><rect class="fond" x="70" y="20" width="220" height="110" rx="7"/><rect class="gris" x="88" y="38" width="90" height="8" rx="3"/><rect class="gris" x="238" y="38" width="34" height="8" rx="3"/><rect class="gris" x="88" y="58" width="70" height="8" rx="3"/><rect class="gris" x="238" y="58" width="34" height="8" rx="3"/><rect class="gris" x="88" y="78" width="100" height="8" rx="3"/><rect class="gris" x="238" y="78" width="34" height="8" rx="3"/><rect class="vif" x="214" y="100" width="58" height="16" rx="4"/></svg>
+      <div>
+        <h3>Site du Jardin des Colombes</h3>
+        <p class="doux">Site vitrine de quatre pages avec un calcul de devis en direct.</p>
+        <ul class="tags"><li>Web</li></ul>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="page bloc" id="veille">
+  <h2>Veille&nbsp;: la facturation électronique obligatoire</h2>
+  <p class="intro">Je suis cette réforme parce qu'elle touche directement les clients que je dépanne&nbsp;: leur ERP doit échanger ses factures avec une plateforme agréée. Je regarde le calendrier, les formats et la sécurité.</p>
+  <div class="filtres" data-cible=".articles article" role="group" aria-label="Filtrer">
+    <button type="button" value="" aria-pressed="true">Toute la veille</button>
+    <button type="button" value="avant" aria-pressed="false">Avant la réforme</button>
+    <button type="button" value="septembre" aria-pressed="false">Septembre 2026</button>
+    <button type="button" value="automne" aria-pressed="false">Octobre et novembre</button>
+    <button type="button" value="decembre" aria-pressed="false">Décembre</button>
+  </div>
+  <div class="articles">
+    <article data-tags="avant">
+      <p class="date">13 avril 2026, IT for Business</p>
+      <h3>La cybersécurité, angle mort de la réforme&nbsp;?</h3>
+      <p>Les plateformes agréées concentrent des données financières, donc elles attirent les attaquants. Risques cités&nbsp;: rançongiciel, usurpation d'identité et fausses factures avec un RIB modifié.</p>
+      <p><a href="https://www.itforbusiness.fr/facture-electronique-la-cybersecurite-angle-mort-de-la-reforme-102457">Lire l'article de IT for Business</a></p>
+    </article>
+    <article data-tags="avant">
+      <p class="date">Août 2026, IT Social</p>
+      <h3>La DGFiP annonce une tolérance au démarrage</h3>
+      <p>L'administration promet de ne pas sanctionner, au lancement, les entreprises de bonne foi en difficulté. Un numéro d'assistance est ouvert.</p>
+      <p><a href="https://itsocial.fr/metiers/metiers-actualites/facturation-electronique-la-dgfip-annonce-une-tolerance-au-demarrage-et-ouvre-un-numero-dassistance/">Lire l'article de IT Social</a></p>
+    </article>
+    <article data-tags="septembre">
+      <p class="date">1er septembre 2026, economie.gouv.fr</p>
+      <h3>Coup d'envoi de la réforme</h3>
+      <p>La réception des factures électroniques devient obligatoire pour toutes les entreprises, par une plateforme agréée.</p>
+      <p><a href="https://www.economie.gouv.fr/actualites/facturation-electronique-entre-entreprises-coup-denvoi-de-la-reforme">Lire l'article de economie.gouv.fr</a></p>
+    </article>
+    <article data-tags="septembre">
+      <p class="date">7 septembre 2026, DAF Magazine</p>
+      <h3>Les DAF, nouvelles cibles des risques cyber</h3>
+      <p>Hameçonnage, faux agents de plateforme, déni de service&nbsp;: l'article conseille l'authentification multifacteur partout et une revue des droits d'accès.</p>
+      <p><a href="https://www.daf-mag.fr/bi-1244/outils-si-2132/facturation-electronique-les-daf-nouvelles-cibles-des-risques-cyber-27195">Lire l'article de DAF Magazine</a></p>
+    </article>
+    <article data-tags="automne">
+      <p class="date">19 novembre 2026, DocuWare (éditeur)</p>
+      <h3>Les PME doivent-elles anticiper&nbsp;?</h3>
+      <p>Au comité de suivi du 8 octobre, 75&nbsp;% des entreprises soumises à la TVA avaient choisi leur plateforme. Le moratoire voté pour les PME le 3 novembre n'est pas entré en vigueur.</p>
+      <p><a href="https://start.docuware.com/fr/blog/facturation-electronique-2027-les-pme-sont-elles-pr%C3%AAtes">Lire l'article de DocuWare</a></p>
+    </article>
+    <article data-tags="automne">
+      <p class="date">19 novembre 2026, Axis Solutions</p>
+      <h3>Facturation électronique et cyberattaques</h3>
+      <p>De faux techniciens appellent au nom d'une plateforme et demandent une prise en main à distance. C'est le même geste que le mien au support&nbsp;: le client doit pouvoir vérifier qui l'appelle.</p>
+      <p><a href="https://www.axis-solutions.fr/facturation-electronique-cyberattaques-proteger-sa-societe/">Lire l'article de Axis Solutions</a></p>
+    </article>
+    <article data-tags="decembre">
+      <p class="date">3 décembre 2026, LégiFiscal</p>
+      <h3>Calendrier et obligations 2026-2027</h3>
+      <p>Trois formats sont acceptés&nbsp;: Factur-X, UBL et CII. Un PDF envoyé par mail ne suffit pas. Les PME devront émettre à partir du 1er septembre 2027.</p>
+      <p><a href="https://www.legifiscal.fr/reperes-fiscaux/facturation-electronique-calendrier-obligations.html">Lire l'article de LégiFiscal</a></p>
+    </article>
+    <article data-tags="decembre">
+      <p class="date">10 décembre 2026, Compta Online</p>
+      <h3>Calendrier, obligations et sanctions</h3>
+      <p>Premier bilan rapporté&nbsp;: 87 millions de factures échangées et des rejets à l'émission passés de 4,65&nbsp;% en septembre à 2,07&nbsp;% en novembre.</p>
+      <p><a href="https://www.compta-online.com/facturation-electronique-ao5562">Lire l'article de Compta Online</a></p>
+    </article>
+  </div>
+  <div class="bilan">
+    <h3>Ce que j'en retiens pour mon métier</h3>
+    <ul>
+      <li>La réception est obligatoire depuis le 1er septembre 2026. L'émission le sera pour les PME le 1er septembre 2027&nbsp;: les demandes de mise à jour de l'ERP vont continuer.</li>
+      <li>Une facture électronique est un fichier structuré, pas un PDF. Le support doit savoir lire un rejet et corriger la donnée à la source.</li>
+      <li>La réforme attire les fraudeurs, y compris de faux techniciens. Avant d'accepter une prise en main à distance, un client doit pouvoir vérifier qui l'appelle.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="page bloc" id="contact">
+  <h2>Me contacter</h2>
+  <p class="intro">Pour échanger sur mon parcours, mon alternance ou une réalisation.</p>
+  <div class="contact">
+    <a href="mailto:haroldnaoussy@gmail.com"><h3>E-mail</h3>haroldnaoussy@gmail.com</a>
+    <a href="https://linkedin.com/in/harold-naoussy"><h3>LinkedIn</h3>linkedin.com/in/harold-naoussy</a>
+    <a href="https://github.com/haroldnaoussy-prog"><h3>GitHub</h3>github.com/haroldnaoussy-prog</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="page">
+    <div>
+      <p><b>Harold Naoussy</b></p>
+      <p class="doux">Technicien support ERP en alternance chez 1Life, étudiant en BTS SIO option SISR à l'Institut F2I.</p>
+    </div>
+    <ul>
+      <li><a href="1life.html">Mon alternance chez 1Life</a></li>
+      <li><a href="epreuve-e5.html">Épreuve E5</a></li>
+      <li><a href="projets.html">Projets</a></li>
+    </ul>
+    <p class="doux">© 2026 Harold Naoussy. Site hébergé sur GitHub Pages, sans cookie ni traceur. Police Barlow, licence OFL.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

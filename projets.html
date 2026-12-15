@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes projets, Harold Naoussy</title>
+<meta name="description" content="Projets réseau, systèmes, bases de données et web de Harold Naoussy.">
+<link rel="icon" href="icone.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<header class="barre">
+  <div class="page">
+    <a class="logo" href="index.html">Harold Naoussy</a>
+    <nav id="menu" popover aria-label="Menu principal">
+      <a href="index.html#a-propos">À propos</a>
+      <a href="1life.html">1Life</a>
+      <a href="index.html#parcours">Parcours</a>
+      <a href="projets.html" aria-current="page">Projets</a>
+      <a href="index.html#veille">Veille</a>
+      <a href="bts-sio.html">BTS SIO</a>
+      <a href="epreuve-e5.html">Épreuve E5</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button class="rond" id="theme" type="button" aria-label="Changer de thème">Thème</button>
+    <button class="rond burger" type="button" popovertarget="menu">Menu</button>
+  </div>
+</header>
+
+<main id="contenu">
+<div class="page tete">
+  <h1>Mes projets</h1>
+  <p class="intro">Un projet d'entreprise, trois travaux de formation et deux sites web.</p>
+</div>
+
+<section class="page projet" id="reseau">
+  <div>
+    <h2>Deux réseaux reliés par un routeur</h2>
+    <p>Deux réseaux locaux qui ne se voient pas, puis un routeur pour les faire communiquer. J'ai monté l'ensemble dans Cisco Packet Tracer.</p>
+    <p><a href="epreuve-e5.html#r13">Voir la réalisation R13</a></p>
+    <ul class="tags"><li>Réseau</li><li>Cisco Packet Tracer</li><li>TCP/IP</li></ul>
+  </div>
+  <div>
+    <div class="defile large"><svg viewBox="0 0 900 450" role="img" aria-label="Schéma : le réseau 192.168.0.0/24 à gauche et le réseau 192.168.1.0/24 à droite, reliés par un routeur.">
+        <path class="fil" d="M370 70H225V170M530 70H675V170M225 226V290M675 226V290M85 290H365M535 290H815M85 290V340M225 290V340M365 290V340M535 290V340M675 290V340M815 290V340"/>
+        <circle class="noeud" cx="225" cy="290" r="6"/><circle class="noeud" cx="675" cy="290" r="6"/>
+        <rect class="boite" x="370" y="36" width="160" height="68" rx="8"/><text x="450" y="77">Routeur</text>
+        <text class="petit" x="225" y="50">Gig0/0&nbsp;: 192.168.0.254</text><text class="petit" x="675" y="50">Gig0/1&nbsp;: 192.168.1.254</text>
+        <rect class="boite" x="135" y="170" width="180" height="56" rx="8"/><text x="225" y="204">Commutateur 1</text>
+        <rect class="boite" x="585" y="170" width="180" height="56" rx="8"/><text x="675" y="204">Commutateur 2</text>
+        <rect class="boite" x="23" y="340" width="124" height="66" rx="6"/><text x="85" y="368">PC 1</text><text class="petit" x="85" y="392">192.168.0.1</text>
+        <rect class="boite" x="163" y="340" width="124" height="66" rx="6"/><text x="225" y="368">PC 2</text><text class="petit" x="225" y="392">192.168.0.2</text>
+        <rect class="boite" x="303" y="340" width="124" height="66" rx="6"/><text x="365" y="368">PC 3</text><text class="petit" x="365" y="392">192.168.0.3</text>
+        <rect class="boite" x="473" y="340" width="124" height="66" rx="6"/><text x="535" y="368">PC 4</text><text class="petit" x="535" y="392">192.168.1.1</text>
+        <rect class="boite" x="613" y="340" width="124" height="66" rx="6"/><text x="675" y="368">PC 5</text><text class="petit" x="675" y="392">192.168.1.2</text>
+        <rect class="boite" x="753" y="340" width="124" height="66" rx="6"/><text x="815" y="368">PC 6</text><text class="petit" x="815" y="392">192.168.1.3</text>
+        <text class="petit" x="225" y="438">Réseau 192.168.0.0/24</text><text class="petit" x="675" y="438">Réseau 192.168.1.0/24</text>
+      </svg></div>
+    <div class="defile"><table>
+      <thead><tr><th>Équipement</th><th>Adresse</th><th>Passerelle</th></tr></thead>
+      <tbody>
+        <tr><td>PC 1 à PC 3</td><td>192.168.0.1 à .3</td><td>192.168.0.254</td></tr>
+        <tr><td>Routeur, Gig0/0</td><td>192.168.0.254</td><td></td></tr>
+        <tr><td>PC 4 à PC 6</td><td>192.168.1.1 à .3</td><td>192.168.1.254</td></tr>
+        <tr><td>Routeur, Gig0/1</td><td>192.168.1.254</td><td></td></tr>
+      </tbody>
+    </table></div>
+    <p>Masque 255.255.255.0 partout. Deux points à ne pas oublier&nbsp;: activer les interfaces du routeur, et donner à chaque poste la passerelle de son propre réseau.</p>
+  </div>
+</section>
+
+<section class="page projet" id="vm">
+  <div>
+    <h2>Maintenance des machines virtuelles</h2>
+    <p>Chez 1Life, les machines virtuelles du support grossissent avec le temps. Le projet automatise leur entretien chaque semaine. <span class="encours">En cours, échéance au 1er janvier 2027.</span></p>
+    <p><a href="epreuve-e5.html#r12">Voir la réalisation R12</a></p>
+    <ul class="tags"><li>Systèmes</li><li>Hyper-V</li><li>PowerShell</li><li>Projet</li></ul>
+  </div>
+  <div>
+    <h3>Ce que le script doit faire, machine par machine</h3>
+    <ol>
+      <li>Vérifier qu'aucun point de contrôle n'empêche le compactage.</li>
+      <li>Défragmenter les disques, puis arrêter la machine proprement.</li>
+      <li>Compacter les disques virtuels dynamiques.</li>
+      <li>Redémarrer la machine, seulement si elle tournait au départ.</li>
+      <li>Noter la taille de chaque disque avant et après.</li>
+    </ol>
+    <h3>Le travail en équipe</h3>
+    <p>Un collègue réduit les journaux SQL, je m'occupe des machines. L'ordre compte&nbsp;: sa partie passe avant la mienne, sinon la place libérée n'est récupérée que la semaine suivante.</p>
+  </div>
+</section>
+
+<section class="page projet" id="cinema">
+  <div>
+    <h2>Base de données cinéma</h2>
+    <p>Une base de films importée dans MySQL, interrogée en SQL, puis affichée sur une page web en PHP.</p>
+    <p><a href="epreuve-e5.html#r9">Voir la réalisation R9</a></p>
+    <ul class="tags"><li>Base de données</li><li>SQL</li><li>MySQL</li><li>PHP</li></ul>
+  </div>
+  <div>
+    <pre><code>-- Nombre de films et recettes totales par genre
+SELECT genre, COUNT(*) AS nb_films, SUM(recettes) AS total_recettes
+FROM Film
+GROUP BY genre
+HAVING COUNT(*) &gt;= 2
+ORDER BY total_recettes DESC;
+
+-- Film qui a fait les plus grosses recettes
+SELECT titre, recettes
+FROM Film
+WHERE recettes = (SELECT MAX(recettes) FROM Film);</code></pre>
+    <p>La page <code>listeFilms.php</code> se connecte à la base avec mysqli, lit la table des films et les affiche un par un.</p>
+  </div>
+</section>
+
+<section class="page projet" id="chat">
+  <div>
+    <h2>Mini-chat</h2>
+    <p>Un petit chat pour apprendre à écrire dans une base depuis une page web. <span class="encours">En cours.</span></p>
+    <p><a href="epreuve-e5.html#r14">Voir la réalisation R14</a></p>
+    <ul class="tags"><li>Base de données</li><li>PHP</li><li>MySQL</li></ul>
+  </div>
+  <div>
+    <div class="defile"><table>
+      <thead><tr><th>Colonne</th><th>Type</th><th>Rôle</th></tr></thead>
+      <tbody>
+        <tr><td><code>id</code></td><td>Entier, clé primaire</td><td>Numéro automatique du message</td></tr>
+        <tr><td><code>pseudo</code></td><td>Texte</td><td>Auteur du message</td></tr>
+        <tr><td><code>message</code></td><td>Texte</td><td>Contenu envoyé par le formulaire</td></tr>
+        <tr><td><code>date</code></td><td>Date et heure</td><td>Remplie par MySQL à l'insertion</td></tr>
+      </tbody>
+    </table></div>
+    <p>L'insertion se fait au début du fichier, avant tout affichage&nbsp;: PHP ne peut plus rediriger le visiteur une fois que la page a commencé à s'écrire.</p>
+    <p>Prochaine étape&nbsp;: une table des utilisateurs avec mot de passe et niveau d'accès.</p>
+  </div>
+</section>
+
+<section class="page projet" id="portfolio">
+  <div>
+    <h2>Ce portfolio</h2>
+    <p>Ce site présente mon parcours et mes réalisations pour l'épreuve E5.</p>
+    <p><a href="epreuve-e5.html#r8">Voir la réalisation R8</a></p>
+    <ul class="tags"><li>Web</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+  </div>
+  <div>
+    <h3>Choix techniques</h3>
+    <ul>
+      <li>HTML, CSS et JavaScript dans des fichiers séparés, sans framework.</li>
+      <li>Thème clair et thème sombre, affichage adapté au téléphone.</li>
+      <li>Fenêtres de détail et menu mobile avec les éléments natifs du navigateur.</li>
+      <li>Polices hébergées avec le site&nbsp;: aucune requête vers un service extérieur.</li>
+      <li>Hébergement gratuit sur GitHub Pages.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="page projet" id="jardin">
+  <div>
+    <h2>Site du Jardin des Colombes</h2>
+    <p>Le site vitrine du Jardin des Colombes, la PME de l'événementiel où j'ai travaillé avant mon alternance.</p>
+    <ul class="tags"><li>Web</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+  </div>
+  <div>
+    <h3>Ce que le site propose</h3>
+    <ul>
+      <li>Quatre pages de présentation avec vidéo et plan d'accès.</li>
+      <li>Une page de location de matériel&nbsp;: le visiteur choisit ses quantités et le devis se calcule en direct.</li>
+      <li>Une demande par e-mail déjà remplie avec le détail du devis.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="page">
+    <div>
+      <p><b>Harold Naoussy</b></p>
+      <p class="doux">Technicien support ERP en alternance chez 1Life, étudiant en BTS SIO option SISR à l'Institut F2I.</p>
+    </div>
+    <ul>
+      <li><a href="1life.html">Mon alternance chez 1Life</a></li>
+      <li><a href="epreuve-e5.html">Épreuve E5</a></li>
+      <li><a href="projets.html">Projets</a></li>
+    </ul>
+    <p class="doux">© 2026 Harold Naoussy. Site hébergé sur GitHub Pages, sans cookie ni traceur. Police Barlow, licence OFL.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
