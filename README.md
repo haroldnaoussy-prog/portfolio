@@ -6,10 +6,11 @@ Site statique en HTML, CSS et JavaScript, sans framework.
 - `1life.html` : alternance chez 1Life
 - `projets.html` : détail des projets
 - `bts-sio.html` : présentation du diplôme
-- `epreuve-e5.html` : tableau de synthèse et fiches R1 à R14
+- `epreuve-e5.html` : tableau de synthèse et fiches R1 à R16
 - `style.css`, `script.js` : mise en page et interactions
 - `particules.js` : animation de l'accueil
 - `barlow-400.woff2`, `barlow-600.woff2`, `barlow-condensed-600.woff2` : police du site (licence dans `LICENCE-Barlow.txt`)
+- `jdc-carte.jpg`, `jdc-materiel.jpg`, `jdc-telephone.jpg` : captures du site du Jardin des Colombes
 - `cv.pdf` : fichier du bouton « Télécharger mon CV », à remplacer si ton CV change (garde ce nom)
 
 ## Mise en ligne sur GitHub Pages
@@ -21,4 +22,4 @@ Site statique en HTML, CSS et JavaScript, sans framework.
 
 ## Ajouter une réalisation
 
-Dans `epreuve-e5.html`, copie une ligne du tableau et un bloc `<details>`, puis change le numéro, le texte et `data-tags` (`1life` ou `ecole`, et les compétences `c1` à `c6`).
+Dans `epreuve-e5.html`, copie une ligne du tableau et un bloc `<details>`, puis change le numéro, le texte et `data-tags` (`1life`, `ecole` ou `jdc`, et les compétences `c1` à `c6`).

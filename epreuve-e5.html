@@ -32,7 +32,7 @@
 <main id="contenu">
 <div class="page tete">
   <h1>Épreuve E5</h1>
-  <p class="intro">Support et mise à disposition de services informatiques. Voici les 14 réalisations que je prépare pour cette épreuve&nbsp;: 10 chez 1Life et 4 en formation.</p>
+  <p class="intro">Support et mise à disposition de services informatiques. Voici les 16 réalisations que je prépare pour cette épreuve&nbsp;: 10 chez 1Life, 5 en formation et une pour Le Jardin des Colombes.</p>
 </div>
 
 <section class="page bloc">
@@ -55,6 +55,8 @@
         <tr><td><a href="#r12">R12</a></td><td>Maintenance hebdomadaire des machines virtuelles internes</td><td>Depuis nov. 2026</td><td>X</td><td></td><td></td><td>X</td><td></td><td></td></tr>
         <tr><td><a href="#r13">R13</a></td><td>Deux réseaux locaux reliés par un routeur</td><td>Nov. 2026</td><td></td><td></td><td></td><td></td><td>X</td><td></td></tr>
         <tr><td><a href="#r14">R14</a></td><td>Mini-chat en PHP et MySQL</td><td>Déc. 2026</td><td></td><td></td><td>X</td><td></td><td></td><td></td></tr>
+        <tr><td><a href="#r15">R15</a></td><td>Gestion des films et des comptes en PHP et MySQL</td><td>Déc. 2026</td><td></td><td></td><td>X</td><td></td><td></td><td></td></tr>
+        <tr><td><a href="#r16">R16</a></td><td>Refonte du site web du Jardin des Colombes</td><td>Déc. 2026</td><td></td><td></td><td>X</td><td></td><td></td><td></td></tr>
       </tbody>
     </table>
   </div>
@@ -75,6 +77,7 @@
     <button type="button" value="" aria-pressed="true">Toutes</button>
     <button type="button" value="1life" aria-pressed="false">Chez 1Life</button>
     <button type="button" value="ecole" aria-pressed="false">En formation</button>
+    <button type="button" value="jdc" aria-pressed="false">Jardin des Colombes</button>
     <button type="button" value="c1" aria-pressed="false">C1</button>
     <button type="button" value="c2" aria-pressed="false">C2</button>
     <button type="button" value="c3" aria-pressed="false">C3</button>
@@ -267,6 +270,40 @@
 <li>Étape suivante&nbsp;: une table des utilisateurs avec mot de passe et niveau d'accès.</li>
 </ol>
 <p><b>Environnement.</b> PHP, MySQL, phpMyAdmin, VS Code.</p>
+    </div>
+  </details>
+  <details id="r15" data-tags="ecole c3">
+    <summary><b>R15</b><span>Gestion des films et des comptes en PHP et MySQL</span><span class="date">École, C3</span></summary>
+    <div>
+<p>En cours, avec mon professeur, j'ai fait évoluer la page des films&nbsp;: on peut maintenant modifier un film, le supprimer, et créer un compte (15/12/2026).</p>
+<ol>
+<li>Liste des films triée par titre, avec une icône pour modifier et une icône pour supprimer sur chaque ligne.</li>
+<li>Modification&nbsp;: un formulaire prérempli avec les données du film, puis une page qui enregistre les changements (<code>UPDATE</code>).</li>
+<li>Suppression d'un film à partir de son identifiant (<code>DELETE</code>), puis retour automatique à la liste.</li>
+<li>Création de la table <code>user</code>&nbsp;: adresse mail unique, rôle limité à «&nbsp;user&nbsp;» ou «&nbsp;admin&nbsp;».</li>
+<li>Page d'inscription&nbsp;: un mail déjà utilisé est refusé, et le mot de passe est haché avant d'être enregistré.</li>
+</ol>
+<p><b>Panne résolue.</b> La page ne trouvait plus la base de données&nbsp;: le code visait le port 8889, alors que MySQL écoutait sur le port 3306 de mon poste.</p>
+<p><b>À améliorer.</b> Passer aux requêtes préparées pour bloquer les injections SQL, demander une confirmation avant de supprimer, et réserver la modification et la suppression aux administrateurs.</p>
+<p>Schéma des pages dans <a href="projets.html#cinema">la page projets</a>.</p>
+    </div>
+  </details>
+  <details id="r16" data-tags="jdc c3">
+    <summary><b>R16</b><span>Refonte du site web du Jardin des Colombes</span><span class="date">Jardin des Colombes, C3</span></summary>
+    <div>
+<p>J'ai refait le site de la salle de réception du Jardin des Colombes, à Herblay, et je l'ai mis en ligne le 15 décembre 2026. Il remplace l'ancien site de quatre pages.</p>
+<p><b>Besoin.</b> Présenter la salle et ses tarifs, et recevoir chaque demande par mail avec un devis déjà prérempli.</p>
+<ol>
+<li>Une seule page&nbsp;: vidéo d'accueil, salle, services, matériel, avis, questions fréquentes et prise de rendez-vous.</li>
+<li>Location de matériel&nbsp;: le visiteur choisit ses quantités et le total se calcule en direct. Le tarif de la salle dépend du jour choisi.</li>
+<li>Devis en PDF créé dans le navigateur, puis envoyé à la boîte mail de l'entreprise par un script Google.</li>
+<li>Version téléphone&nbsp;: matériel replié par catégorie, total toujours visible.</li>
+<li>Référencement et partage&nbsp;: titre avec l'activité et la ville, description, image d'aperçu.</li>
+<li>Mise en ligne sur GitHub Pages. L'ancienne version reste dans l'historique du dépôt.</li>
+</ol>
+<p><b>Données personnelles.</b> Les mentions légales indiquent l'hébergeur, l'usage des données et leur durée de conservation. Un champ piège écarte les robots.</p>
+<p><b>Environnement.</b> HTML, CSS, JavaScript, jsPDF, Google Apps Script, GitHub Pages.</p>
+<p><a href="https://haroldnaoussy-prog.github.io/jardindescolombes/">Visiter le site</a>, ou voir les captures dans <a href="projets.html#jardin">la page projets</a>.</p>
     </div>
   </details>
 </section>

@@ -92,14 +92,72 @@
   </div>
 </section>
 
+<section class="page projet" id="jardin">
+  <div>
+    <h2>Site du Jardin des Colombes</h2>
+    <p>Le site d'une salle de réception à Herblay, l'entreprise où j'ai géré l'informatique avant mon alternance. Je l'ai entièrement refait en décembre 2026.</p>
+    <p><a href="https://haroldnaoussy-prog.github.io/jardindescolombes/">Visiter le site</a></p>
+    <p><a href="https://github.com/haroldnaoussy-prog/jardindescolombes">Voir le code sur GitHub</a></p>
+    <p><a href="epreuve-e5.html#r16">Voir la réalisation R16</a></p>
+    <ul class="tags"><li>Web</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Google Apps Script</li></ul>
+  </div>
+  <div>
+    <img src="jdc-materiel.jpg" alt="Page de location de matériel du site : des articles avec leurs quantités, et à droite la sélection avec un total de 300 euros." width="1280" height="800" loading="lazy">
+    <h3>Du formulaire au devis</h3>
+    <div class="defile large"><svg viewBox="0 0 900 144" role="img" aria-label="Le formulaire crée un devis PDF, qu'un script Google envoie à la boîte mail de l'entreprise.">
+        <path class="fil" marker-end="url(#suite)" d="M210 72H244"/><path class="fil" marker-end="url(#suite)" d="M434 72H468"/><path class="fil" marker-end="url(#suite)" d="M658 72H692"/>
+        <defs><marker id="suite" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="noeud" d="M0 0L10 5L0 10z"/></marker></defs>
+        <rect class="boite" x="22" y="30" width="186" height="84" rx="8"/><text x="115" y="66">Formulaire</text><text class="petit" x="115" y="92">Dates, matériel</text><rect class="boite" x="246" y="30" width="186" height="84" rx="8"/><text x="339" y="66">Devis PDF</text><text class="petit" x="339" y="92">Dans le navigateur</text><rect class="boite" x="470" y="30" width="186" height="84" rx="8"/><text x="563" y="66">Script Google</text><text class="petit" x="563" y="92">Apps Script</text><rect class="boite" x="694" y="30" width="186" height="84" rx="8"/><text x="787" y="66">Boîte mail</text><text class="petit" x="787" y="92">De l'entreprise</text>
+      </svg></div>
+    <p>Si l'envoi échoue, le visiteur peut encore passer par sa messagerie ou copier le texte&nbsp;: sa demande n'est pas perdue.</p>
+    <div class="mobile">
+      <img src="jdc-telephone.jpg" alt="Version téléphone : les catégories de matériel sont repliées et une barre en bas affiche le total." width="520" height="1040" loading="lazy">
+      <div>
+        <h3>Ce que j'ai travaillé</h3>
+        <ul>
+          <li>Téléphone&nbsp;: le matériel est replié par catégorie et le total reste toujours visible.</li>
+          <li>Tarifs&nbsp;: le prix de la salle change selon le jour choisi.</li>
+          <li>Référencement&nbsp;: un titre avec l'activité et la ville, une description et une image quand on partage le lien.</li>
+          <li>Données personnelles&nbsp;: mentions légales, durée de conservation, polices hébergées avec le site.</li>
+          <li>Robots&nbsp;: un champ piège bloque les envois automatiques.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="page projet" id="cinema">
   <div>
     <h2>Base de données cinéma</h2>
-    <p>Une base de films importée dans MySQL, interrogée en SQL, puis affichée sur une page web en PHP.</p>
+    <p>Une base de films importée dans MySQL, d'abord interrogée en SQL, puis gérée depuis un petit site en PHP&nbsp;: liste, modification, suppression et inscription.</p>
+    <p><a href="epreuve-e5.html#r15">Voir la réalisation R15</a></p>
     <p><a href="epreuve-e5.html#r9">Voir la réalisation R9</a></p>
     <ul class="tags"><li>Base de données</li><li>SQL</li><li>MySQL</li><li>PHP</li></ul>
   </div>
   <div>
+    <div class="defile large"><svg viewBox="0 0 900 400" role="img" aria-label="Schéma des pages : l'inscription mène à la liste des films, qui mène à la modification et à la suppression. Toutes les pages utilisent la base cinema.">
+        <defs><marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path class="noeud" d="M0 0L10 5L0 10z"/></marker></defs>
+        <path class="fil" marker-end="url(#fleche)" d="M230 63H348"/><path class="fil" marker-end="url(#fleche)" d="M550 63H668"/><path class="fil" marker-end="url(#fleche)" d="M770 96V158"/><path class="fil" marker-end="url(#fleche)" d="M450 96V158"/>
+        <path class="fil" marker-end="url(#fleche)" d="M130 96V342H268"/><path class="fil" marker-end="url(#fleche)" d="M450 226V298"/><path class="fil" marker-end="url(#fleche)" d="M770 226V342H632"/>
+        <rect class="boite" x="30" y="30" width="200" height="66" rx="8"/><text x="130" y="59">inscription.php</text><text class="petit" x="130" y="83">INSERT</text>
+        <rect class="boite" x="350" y="30" width="200" height="66" rx="8"/><text x="450" y="59">listeFilms.php</text><text class="petit" x="450" y="83">SELECT</text>
+        <rect class="boite" x="670" y="30" width="200" height="66" rx="8"/><text x="770" y="59">modif.php</text><text class="petit" x="770" y="83">Formulaire prérempli</text>
+        <rect class="boite" x="350" y="160" width="200" height="66" rx="8"/><text x="450" y="189">sup.php</text><text class="petit" x="450" y="213">DELETE</text>
+        <rect class="boite" x="670" y="160" width="200" height="66" rx="8"/><text x="770" y="189">modif2.php</text><text class="petit" x="770" y="213">UPDATE</text>
+        <rect class="boite" x="270" y="300" width="360" height="84" rx="8"/><text x="450" y="336">Base cinema</text><text class="petit" x="450" y="362">Tables film et user</text>
+      </svg></div>
+    <h3>La table des comptes</h3>
+    <div class="defile"><table>
+      <thead><tr><th>Colonne</th><th>Type</th><th>Rôle</th></tr></thead>
+      <tbody>
+        <tr><td><code>id</code></td><td>Entier, clé primaire</td><td>Numéro automatique</td></tr>
+        <tr><td><code>nom</code>, <code>prenom</code></td><td>Texte</td><td>Identité de l'utilisateur</td></tr>
+        <tr><td><code>mail</code></td><td>Texte, unique</td><td>Un seul compte par adresse</td></tr>
+        <tr><td><code>mdp</code></td><td>Texte, 255 caractères</td><td>Mot de passe haché, jamais en clair</td></tr>
+        <tr><td><code>role</code></td><td>«&nbsp;user&nbsp;» ou «&nbsp;admin&nbsp;»</td><td>«&nbsp;user&nbsp;» par défaut</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Exemples de requêtes</h3>
     <pre><code>-- Nombre de films et recettes totales par genre
 SELECT genre, COUNT(*) AS nb_films, SUM(recettes) AS total_recettes
 FROM Film
@@ -111,7 +169,6 @@ ORDER BY total_recettes DESC;
 SELECT titre, recettes
 FROM Film
 WHERE recettes = (SELECT MAX(recettes) FROM Film);</code></pre>
-    <p>La page <code>listeFilms.php</code> se connecte à la base avec mysqli, lit la table des films et les affiche un par un.</p>
   </div>
 </section>
 
@@ -153,22 +210,6 @@ WHERE recettes = (SELECT MAX(recettes) FROM Film);</code></pre>
       <li>Fenêtres de détail et menu mobile avec les éléments natifs du navigateur.</li>
       <li>Polices hébergées avec le site&nbsp;: aucune requête vers un service extérieur.</li>
       <li>Hébergement gratuit sur GitHub Pages.</li>
-    </ul>
-  </div>
-</section>
-
-<section class="page projet" id="jardin">
-  <div>
-    <h2>Site du Jardin des Colombes</h2>
-    <p>Le site vitrine du Jardin des Colombes, la PME de l'événementiel où j'ai travaillé avant mon alternance.</p>
-    <ul class="tags"><li>Web</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-  </div>
-  <div>
-    <h3>Ce que le site propose</h3>
-    <ul>
-      <li>Quatre pages de présentation avec vidéo et plan d'accès.</li>
-      <li>Une page de location de matériel&nbsp;: le visiteur choisit ses quantités et le devis se calcule en direct.</li>
-      <li>Une demande par e-mail déjà remplie avec le détail du devis.</li>
     </ul>
   </div>
 </section>

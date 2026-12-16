@@ -122,7 +122,7 @@ svg .petit { font-weight: 400; font-size: 18px; fill: light-dark(#48605f, #a9c1c
 .cartes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .cartes a { display: flex; flex-direction: column; color: inherit; text-decoration: none; background: light-dark(#ffffff, #123035); border-radius: 12px; overflow: hidden; }
 .cartes a:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
-.cartes svg { display: block; width: 100%; height: auto; background: light-dark(#dbe7e3, #17393f); }
+.cartes svg, .cartes img { display: block; width: 100%; height: auto; background: light-dark(#dbe7e3, #17393f); }
 .cartes div { padding: 18px 20px 22px; }
 .cartes p { margin: 6px 0 12px; }
 .tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
@@ -164,6 +164,9 @@ svg .petit { font-weight: 400; font-size: 18px; fill: light-dark(#48605f, #a9c1c
 .projet h2 { font-size: 40px; }
 .projet .tags, .panneau .tags { margin-top: 18px; }
 .projet > div:last-child > * + * { margin-top: 16px; }
+.projet img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.mobile { display: grid; grid-template-columns: 240px 1fr; gap: 32px; align-items: center; }
+.mobile ul { margin-top: 12px; }
 .projet svg { display: block; width: 100%; height: auto; background: light-dark(#ffffff, #123035); border-radius: 12px; }
 pre { background: light-dark(#0f2a2e, #061518); color: #e3f0ee; padding: 20px; border-radius: 10px; overflow-x: auto; line-height: 1.5; }
 .defile { overflow-x: auto; background: light-dark(#ffffff, #123035); border-radius: 12px; }
@@ -215,6 +218,8 @@ footer p + p { margin-top: 10px; }
   .parcours { flex-direction: column; gap: 48px; }
   .cartes, .trois, .deux, .articles, .contact, .methode, .codes, footer .page { grid-template-columns: 1fr; }
   .projet { padding-block: 40px; }
+  .mobile { grid-template-columns: 1fr; }
+  .mobile img { max-width: 240px; }
   .panneau, .fenetre, .bilan { padding: 24px 20px; }
   summary { grid-template-columns: 40px 1fr; padding: 16px 18px; }
   summary .date { grid-column: 2; }
